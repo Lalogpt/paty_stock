@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "945521408783",
+    "project_id": "partystock-648b0",
+    "storage_bucket": "partystock-648b0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:945521408783:android:665c90715be24b57aedc7a",
+        "android_client_info": {
+          "package_name": "com.example.party_stock"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDq_YbWYmBbNykbHhrqR5mm61vFCjAm-ZM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
